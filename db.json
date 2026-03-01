@@ -1,0 +1,528 @@
+{
+  "expenses": [
+    {
+      "id": "2",
+      "userId": "example@gmail.com",
+      "title": "Salary",
+      "amount": 4801,
+      "category": "Other",
+      "type": "income",
+      "date": "2023-01-01",
+      "createdAt": "2023-01-01T09:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "3",
+      "userId": "example@gmail.com",
+      "title": "Flight Tickets",
+      "amount": 424,
+      "category": "Travel",
+      "type": "expense",
+      "date": "2023-03-20",
+      "createdAt": "2023-03-20T14:20:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "4",
+      "userId": "example@gmail.com",
+      "title": "Electricity Bill",
+      "amount": 75,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2023-02-10",
+      "createdAt": "2023-02-10T16:45:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "5",
+      "userId": "example@gmail.com",
+      "title": "Freelance Work",
+      "amount": 650,
+      "category": "Other",
+      "type": "income",
+      "date": "2023-04-18",
+      "createdAt": "2023-04-18T13:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "6",
+      "userId": "example@gmail.com",
+      "title": "Restaurant",
+      "amount": 55,
+      "category": "Food",
+      "type": "expense",
+      "date": "2023-05-22",
+      "createdAt": "2023-05-22T20:15:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "7",
+      "userId": "example@gmail.com",
+      "title": "Gym Membership",
+      "amount": 45,
+      "category": "Health",
+      "type": "expense",
+      "date": "2023-06-05",
+      "createdAt": "2023-06-05T08:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "8",
+      "userId": "example@gmail.com",
+      "title": "Bonus",
+      "amount": 1200,
+      "category": "Other",
+      "type": "income",
+      "date": "2023-12-20",
+      "createdAt": "2023-12-20T10:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "10",
+      "userId": "example@gmail.com",
+      "title": "Grocery Shopping",
+      "amount": 165,
+      "category": "Food",
+      "type": "expense",
+      "date": "2024-01-15",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "11",
+      "userId": "example@gmail.com",
+      "title": "Salary",
+      "amount": 5000,
+      "category": "Other",
+      "type": "income",
+      "date": "2024-01-01",
+      "createdAt": "2024-01-01T09:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "12",
+      "userId": "example@gmail.com",
+      "title": "Flight Tickets",
+      "amount": 450,
+      "category": "Travel",
+      "type": "expense",
+      "date": "2024-02-20",
+      "createdAt": "2024-02-20T14:20:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "13",
+      "userId": "example@gmail.com",
+      "title": "Electricity Bill",
+      "amount": 85.75,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2024-01-10",
+      "createdAt": "2024-01-10T16:45:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "14",
+      "userId": "example@gmail.com",
+      "title": "New Laptop",
+      "amount": 1200,
+      "category": "Shopping",
+      "type": "expense",
+      "date": "2024-03-25",
+      "createdAt": "2024-03-25T11:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "15",
+      "userId": "example@gmail.com",
+      "title": "Freelance Project",
+      "amount": 800,
+      "category": "Other",
+      "type": "income",
+      "date": "2024-04-18",
+      "createdAt": "2024-04-18T13:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "16",
+      "userId": "example@gmail.com",
+      "title": "Restaurant Dinner",
+      "amount": 65.25,
+      "category": "Food",
+      "type": "expense",
+      "date": "2024-05-22",
+      "createdAt": "2024-05-22T20:15:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "17",
+      "userId": "example@gmail.com",
+      "title": "Internet Bill",
+      "amount": 50,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2024-06-05",
+      "createdAt": "2024-06-05T08:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "18",
+      "userId": "example@gmail.com",
+      "title": "Car Insurance",
+      "amount": 320,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2024-07-12",
+      "createdAt": "2024-07-12T09:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "19",
+      "userId": "example@gmail.com",
+      "title": "Consulting Fee",
+      "amount": 1500,
+      "category": "Other",
+      "type": "income",
+      "date": "2024-08-15",
+      "createdAt": "2024-08-15T14:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "20",
+      "userId": "example@gmail.com",
+      "title": "Clothing",
+      "amount": 180,
+      "category": "Shopping",
+      "type": "expense",
+      "date": "2024-09-10",
+      "createdAt": "2024-09-10T16:20:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "21",
+      "userId": "example@gmail.com",
+      "title": "Medical Checkup",
+      "amount": 150,
+      "category": "Health",
+      "type": "expense",
+      "date": "2024-10-05",
+      "createdAt": "2024-10-05T11:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "22",
+      "userId": "example@gmail.com",
+      "title": "Bonus",
+      "amount": 2000,
+      "category": "Other",
+      "type": "income",
+      "date": "2024-12-20",
+      "createdAt": "2024-12-20T10:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "30",
+      "userId": "example@gmail.com",
+      "title": "Grocery Shopping",
+      "amount": 175,
+      "category": "Food",
+      "type": "expense",
+      "date": "2025-01-15",
+      "createdAt": "2025-01-15T10:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "31",
+      "userId": "example@gmail.com",
+      "title": "Salary",
+      "amount": 5200,
+      "category": "Other",
+      "type": "income",
+      "date": "2025-01-01",
+      "createdAt": "2025-01-01T09:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "32",
+      "userId": "example@gmail.com",
+      "title": "Vacation Package",
+      "amount": 1800,
+      "category": "Travel",
+      "type": "expense",
+      "date": "2025-02-20",
+      "createdAt": "2025-02-20T14:20:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "33",
+      "userId": "example@gmail.com",
+      "title": "Electricity Bill",
+      "amount": 90,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2025-01-10",
+      "createdAt": "2025-01-10T16:45:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "34",
+      "userId": "example@gmail.com",
+      "title": "New Phone",
+      "amount": 950,
+      "category": "Shopping",
+      "type": "expense",
+      "date": "2025-03-25",
+      "createdAt": "2025-03-25T11:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "35",
+      "userId": "example@gmail.com",
+      "title": "Freelance Project",
+      "amount": 1200,
+      "category": "Other",
+      "type": "income",
+      "date": "2025-04-18",
+      "createdAt": "2025-04-18T13:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "36",
+      "userId": "example@gmail.com",
+      "title": "Fine Dining",
+      "amount": 120,
+      "category": "Food",
+      "type": "expense",
+      "date": "2025-05-22",
+      "createdAt": "2025-05-22T20:15:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "37",
+      "userId": "example@gmail.com",
+      "title": "Internet Bill",
+      "amount": 55,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2025-06-05",
+      "createdAt": "2025-06-05T08:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "38",
+      "userId": "example@gmail.com",
+      "title": "Gym Annual",
+      "amount": 480,
+      "category": "Health",
+      "type": "expense",
+      "date": "2025-07-01",
+      "createdAt": "2025-07-01T10:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "39",
+      "userId": "example@gmail.com",
+      "title": "Investment Return",
+      "amount": 3500,
+      "category": "Other",
+      "type": "income",
+      "date": "2025-08-10",
+      "createdAt": "2025-08-10T12:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "40",
+      "userId": "example@gmail.com",
+      "title": "Home Repair",
+      "amount": 650,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2025-09-15",
+      "createdAt": "2025-09-15T14:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "41",
+      "userId": "example@gmail.com",
+      "title": "Year End Bonus",
+      "amount": 2500,
+      "category": "Other",
+      "type": "income",
+      "date": "2025-12-25",
+      "createdAt": "2025-12-25T10:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "50",
+      "userId": "example@gmail.com",
+      "title": "Grocery Shopping",
+      "amount": 185,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-01-15",
+      "createdAt": "2026-01-15T10:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "51",
+      "userId": "example@gmail.com",
+      "title": "Salary",
+      "amount": 5500,
+      "category": "Other",
+      "type": "income",
+      "date": "2026-01-01",
+      "createdAt": "2026-01-01T09:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "52",
+      "userId": "example@gmail.com",
+      "title": "International Trip",
+      "amount": 2500,
+      "category": "Travel",
+      "type": "expense",
+      "date": "2026-02-20",
+      "createdAt": "2026-02-20T14:20:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "53",
+      "userId": "example@gmail.com",
+      "title": "Electricity Bill",
+      "amount": 95,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2026-01-10",
+      "createdAt": "2026-01-10T16:45:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "54",
+      "userId": "example@gmail.com",
+      "title": "Smart Watch",
+      "amount": 400,
+      "category": "Shopping",
+      "type": "expense",
+      "date": "2026-03-25",
+      "createdAt": "2026-03-25T11:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "55",
+      "userId": "example@gmail.com",
+      "title": "Contract Work",
+      "amount": 2200,
+      "category": "Other",
+      "type": "income",
+      "date": "2026-04-18",
+      "createdAt": "2026-04-18T13:30:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "56",
+      "userId": "example@gmail.com",
+      "title": "Catering Event",
+      "amount": 350,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-05-22",
+      "createdAt": "2026-05-22T20:15:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "57",
+      "userId": "example@gmail.com",
+      "title": "Internet Bill",
+      "amount": 60,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2026-06-05",
+      "createdAt": "2026-06-05T08:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "58",
+      "userId": "example@gmail.com",
+      "title": "Dental Work",
+      "amount": 800,
+      "category": "Health",
+      "type": "expense",
+      "date": "2026-07-12",
+      "createdAt": "2026-07-12T11:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "59",
+      "userId": "example@gmail.com",
+      "title": "Stock Dividend",
+      "amount": 1800,
+      "category": "Other",
+      "type": "income",
+      "date": "2026-08-20",
+      "createdAt": "2026-08-20T12:00:00Z",
+      "currency": "USD"
+    },
+    {
+      "id": "1772102041721",
+      "userId": "example@gmail.com",
+      "title": "5115jh",
+      "amount": 545454,
+      "category": "Other",
+      "type": "income",
+      "date": "2026-02-04",
+      "createdAt": "2026-02-26T10:34:01.721Z"
+    },
+    {
+      "id": "1772102090456",
+      "userId": "example@gmail.com",
+      "title": "hnb ",
+      "amount": 445,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-03-07",
+      "createdAt": "2026-02-26T10:34:50.456Z"
+    },
+    {
+      "id": "1772103828317",
+      "userId": "example@gmail.com",
+      "title": "Biryani",
+      "amount": 10,
+      "category": "Food",
+      "type": "expense",
+      "date": "2026-02-26",
+      "createdAt": "2026-02-26T11:03:48.317Z"
+    }
+  ],
+  "settings": [
+    {
+      "name": "Joe",
+      "currency": "USD",
+      "highlightOverspending": true,
+      "theme": "dark",
+      "categoryBudgets": [
+        {
+          "category": "Food",
+          "limit": 1000
+        },
+        {
+          "category": "Travel",
+          "limit": 1000
+        },
+        {
+          "category": "Bills",
+          "limit": 100
+        },
+        {
+          "category": "Shopping",
+          "limit": 200
+        },
+        {
+          "category": "Other",
+          "limit": 500
+        }
+      ],
+      "userId": "example@gmail.com",
+      "id": "d410"
+    }
+  ]
+}

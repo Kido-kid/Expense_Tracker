@@ -1,0 +1,21 @@
+
+// TEMPLATES: Login Layout
+
+@use '../atoms/variables' as *;
+
+.login-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: $spacing-3xl;
+  padding: $spacing-lg;
+  flex-wrap: wrap;
+}
+
+.__panel {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

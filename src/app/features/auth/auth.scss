@@ -1,0 +1,115 @@
+// ==========================================================================
+// PAGE: Auth (Legacy Login)
+// ==========================================================================
+
+.LoginComponent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 40px;
+  padding: 20px;
+  flex-wrap: wrap;
+
+  .__descriptivePanel,
+  .__loginFormPanel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* LEFT PANEL */
+.__descriptivePanel {
+  flex-direction: column;
+  text-align: center;
+  max-width: 480px;
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+}
+
+/* Gradient animated brand */
+.brand {
+  background: linear-gradient(270deg, #ff6a00, #ee0979, #00c6ff, #0072ff);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 6s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Taglines */
+.taglineBox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tagline {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* RIGHT PANEL */
+.__loginFormPanel {
+  max-width: 400px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 320px;
+  background: var(--card-bg, #ffffff);
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px var(--card-shadow, rgba(0, 0, 0, 0.1));
+  transition: background 0.3s ease;
+}
+
+/* Login Form */
+.loginBox {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--input-border, #ccc);
+    font-size: 0.95rem;
+    background: var(--bg-primary, white);
+    color: var(--text-primary);
+
+    &:focus {
+      outline: 2px solid #ff6b87;
+      outline-offset: 2px;
+    }
+  }
+}
+
+/* RESPONSIVE BEHAVIOR */
+@media (max-width: 768px) {
+  .LoginComponent {
+    gap: 20px;
+  }
+
+  .taglineBox p:not(:first-child) {
+    display: none;
+  }
+}

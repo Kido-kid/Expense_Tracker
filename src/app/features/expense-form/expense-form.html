@@ -1,0 +1,55 @@
+<aside class="form-modal" role="dialog" aria-modal="true" [attr.aria-label]="expense() ? 'Edit expense' : 'Add new expense'" (click)="onCancel()">
+  <div class="form-modal__content" (click)="$event.stopPropagation()">
+    <header class="form-modal__header">
+      <h2 class="form-modal__title">{{ expense() ? 'Edit Expense' : 'Add New Expense' }}</h2>
+    </header>
+    
+    <form class="form" [formGroup]="expenseForm" (ngSubmit)="onSubmit()">
+      <div class="form__group">
+        <label class="form__label" for="expense-title">Title</label>
+        <input class="form__input" id="expense-title" type="text" formControlName="title" placeholder="Enter title" aria-required="true">
+        @if (expenseForm.get('title')?.invalid && expenseForm.get('title')?.touched) {
+          <small class="form__error" role="alert">Title is required</small>
+        }
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="expense-amount">Amount</label>
+        <input class="form__input" id="expense-amount" type="number" formControlName="amount" placeholder="0.00" aria-required="true">
+        @if (expenseForm.get('amount')?.invalid && expenseForm.get('amount')?.touched) {
+          <small class="form__error" role="alert">Amount must be greater than zero</small>
+        }
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="expense-type">Type</label>
+        <select class="form__select" id="expense-type" formControlName="type" aria-required="true">
+          @for (type of types; track type) {
+            <option [value]="type">{{ type }}</option>
+          }
+        </select>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="expense-category">Category</label>
+        <select class="form__select" id="expense-category" formControlName="category" aria-required="true">
+          @for (cat of categories; track cat) {
+            <option [value]="cat">{{ cat }}</option>
+          }
+        </select>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="expense-date">Date</label>
+        <input class="form__input" id="expense-date" type="date" formControlName="date" aria-required="true">
+      </div>
+
+      <footer class="form__actions">
+        <button type="button" class="form__btn form__btn--secondary" (click)="onCancel()" aria-label="Cancel and close form">Cancel</button>
+        <button type="submit" class="form__btn form__btn--primary" [disabled]="expenseForm.invalid" [attr.aria-label]="expense() ? 'Update expense' : 'Add expense'">
+          {{ expense() ? 'Update' : 'Add' }}
+        </button>
+      </footer>
+    </form>
+  </div>
+</aside>

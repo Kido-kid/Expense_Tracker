@@ -1,0 +1,63 @@
+
+// ATOMS: Buttons
+
+@use 'variables' as *;
+
+.btn {
+    padding: $spacing-md 10px;
+    border-radius: $radius-base;
+    border: none !important;
+    cursor: pointer;
+    font-weight: $font-weight-semibold;
+    transition: background $transition-fast;
+
+    &:disabled {
+        cursor: not-allowed;
+    }
+
+    &--primary {
+        background: $color-primary;
+        color: $color-neutral-100;
+
+        &:hover {
+            background: $color-primary-hover;
+        }
+
+        &:focus-visible {
+            outline: 3px solid $color-primary-light;
+        }
+    }
+
+    &--add {
+        background: $color-primary;
+        color: $color-neutral-100;
+        padding: $spacing-md $spacing-xl;
+
+        &:hover {
+            background: $color-primary-hover;
+        }
+
+        &:focus {
+            outline: 2px solid $color-primary-light;
+            outline-offset: $spacing-2xs;
+        }
+    }
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: $spacing-xs $spacing-sm;
+    border-radius: $radius-sm;
+    transition: background $transition-fast;
+
+    &:hover {
+        background: $color-neutral-400;
+    }
+
+    &:focus {
+        outline: 2px solid $color-primary-light;
+        outline-offset: $spacing-2xs;
+    }
+}

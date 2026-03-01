@@ -1,0 +1,71 @@
+<div class="settings-container">
+  <div class="settings-card">
+    <button class="close-btn" (click)="onCancel()" aria-label="Close settings">✕</button>
+    <h1>Settings</h1>
+    <p class="subtitle">Configure your expense tracker preferences</p>
+
+    <form class="form" [formGroup]="settingsForm" (ngSubmit)="onSubmit()">
+      <div class="form__group">
+        <label class="form__label">Your Name</label>
+        <input class="form__input" type="text" formControlName="name" placeholder="Enter your name">
+        @if (settingsForm.get('name')?.invalid && settingsForm.get('name')?.touched) {
+        <small class="form__error">Name is required</small>
+        }
+      </div>
+
+      <div class="form__group">
+        <label class="form__label">Currency</label>
+        <select class="form__select" formControlName="currency">
+          @for (curr of currencies; track curr) {
+          <option [value]="curr">{{ curr }}</option>
+          }
+        </select>
+      </div>
+
+      @if (showConversionRate) {
+      <div class="form__group">
+        <label class="form__label">Conversion Rate (1 {{ settingsForm.get('currency')?.value }} = ? {{ initialCurrency
+          }})</label>
+        <input class="form__input" type="number" [(ngModel)]="conversionRate" [ngModelOptions]="{standalone: true}"
+          placeholder="Enter conversion rate" step="0.01" min="0.01">
+        <small>Enter how many {{ initialCurrency }} equals 1 {{ settingsForm.get('currency')?.value }}</small>
+      </div>
+      }
+
+      <div class="form__group">
+        <label class="form__label">Category Budget Limits</label>
+        <div class="category-budgets">
+          @for (cat of categories; track cat) {
+          <div class="category-budget-item">
+            <label>{{ cat }}</label>
+            <input class="form__input" type="number" [(ngModel)]="categoryBudgets[cat]"
+              [ngModelOptions]="{standalone: true}" placeholder="0" min="0">
+          </div>
+          }
+        </div>
+      </div>
+
+      <div class="form__group">
+        <label class="form__checkbox-group">
+          <input type="checkbox" formControlName="highlightOverspending">
+          Highlight overspending categories
+        </label>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label">Theme</label>
+        <select class="form__select" formControlName="theme">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+
+      <div class="form__actions">
+        <button type="button" class="form__btn form__btn--secondary" (click)="onCancel()">✕ Cancel</button>
+        <button type="button" class="form__btn form__btn--primary" (click)="onSubmit()">
+          Save Settings
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

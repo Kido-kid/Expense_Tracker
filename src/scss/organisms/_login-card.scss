@@ -1,0 +1,19 @@
+
+// ORGANISMS: Login Card
+
+@use '../atoms/variables' as *;
+
+.login-card {
+  width: 100%;
+  max-width: $login-card-width;
+  background: var(--card-bg, #{$color-neutral-100});
+  padding: $spacing-2xl;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-card var(--card-shadow);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-base;
+}

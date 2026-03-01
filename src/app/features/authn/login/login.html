@@ -1,0 +1,42 @@
+<section class="LoginComponent" role="main" aria-labelledby="welcome-note">
+  <!--Left Panel-->
+  <section class="__descriptivePanel  " aria-live="polite">
+    <h2 id="welcome-note">Welcome to</h2>
+    <h1 class="brand" aria-label="Expense Tracker">Expense Tracker</h1>
+    <div class="taglineBox">
+      <p class="tagline">
+        {{ taglines[activeLine()] }}
+      </p>
+    </div>
+  </section>
+  <!--Right Panel-->
+  <section class="__loginFormPanel __panel " aria-labelledby="login-form-title">
+    <div class="loginCard">
+      <h2 id="login-form-title">Log In</h2>
+      <p>Login to your account</p>
+      <form class="loginBox" [formGroup]="loginForm" (ngSubmit)="onSubmit()" aria-label="Login Form">
+        <div class="form-field">
+          <input type="email" formControlName="email" placeholder="Email : example@gmail.com">
+          @if (loginForm.get('email')?.invalid && loginForm.get('email')?.touched) {
+          <small class="error">Valid email is required</small>
+          }
+        </div>
+        <div class="form-field">
+          <input type="password" formControlName="password" placeholder="Password">
+          @if (loginForm.get('password')?.invalid && loginForm.get('password')?.touched) {
+          @if (loginForm.get('password')?.errors?.['required']) {
+          <small class="error">Password is required</small>
+          }
+          @if (loginForm.get('password')?.errors?.['minlength']) {
+          <small class="error">Password must be at least 6 characters</small>
+          }
+          @if (loginForm.get('password')?.errors?.['specialChar']) {
+          <small class="error">Password must contain a special character</small>
+          }
+          }
+        </div>
+        <button type="submit" class="btn btn--primary" [disabled]="loginForm.invalid">Login</button>
+      </form>
+    </div>
+  </section>
+</section>

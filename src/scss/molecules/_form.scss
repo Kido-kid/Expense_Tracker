@@ -1,0 +1,109 @@
+
+// MOLECULES: Form
+
+@use '../atoms/variables' as *;
+@use '../atoms/index';
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-base;
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.form__label {
+  display: block;
+  font-weight: $font-weight-medium;
+  color: var(--text-primary);
+}
+
+.form__input,
+.form__select {
+  width: 100%;
+  padding: $spacing-md;
+  border: 1px solid var(--input-border, #ccc);
+  border-radius: $radius-base;
+  font-size: $font-size-lg;
+  transition: border-color $transition-fast;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+
+  &:focus {
+    outline: 2px solid $color-primary-light;
+    outline-offset: $spacing-2xs;
+  }
+
+  &:invalid {
+    border-color: $color-danger;
+  }
+}
+
+.form__error {
+  color: $color-danger;
+  font-size: $font-size-base;
+  display: block;
+}
+
+.form__actions {
+  display: flex;
+  gap: $spacing-md;
+  justify-content: flex-end;
+  margin-top: $spacing-sm;
+}
+
+.form__btn {
+  padding: 14px $spacing-lg;
+  border: none;
+  border-radius: $radius-base;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+  transition: background $transition-base;
+
+  &:focus {
+    outline: 2px solid $color-primary-light;
+    outline-offset: $spacing-2xs;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.form__btn--primary {
+  background: $color-primary;
+  color: $color-neutral-100;
+
+  &:hover:not(:disabled) {
+    background: $color-primary-hover;
+  }
+}
+
+.form__btn--secondary {
+  background: $color-neutral-700;
+  color: $color-neutral-100;
+
+  &:hover:not(:disabled) {
+    background: $color-neutral-800;
+  }
+}
+
+.form__checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: $font-weight-medium;
+  color: var(--text-primary);
+
+  input[type="checkbox"] {
+    width: auto;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,23 @@
+
+// ATOMS: Inputs
+
+@use 'variables' as *;
+
+.input {
+  padding: $spacing-md;
+  border-radius: $radius-base;
+  border: 1px solid #ccc;
+  font-size: $font-size-lg;
+
+  &:focus {
+    outline: 2px solid $color-primary-light;
+    outline-offset: $spacing-2xs;
+  }
+}
+
+.input-expenses {
+  @extend .input;
+  flex: 1;
+  min-width: 150px;
+  transition: border-color $transition-fast;
+}

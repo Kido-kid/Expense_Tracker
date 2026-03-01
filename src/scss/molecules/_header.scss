@@ -1,0 +1,11 @@
+
+// MOLECULES: Header
+
+@use '../atoms/variables' as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: $spacing-2xl;
+  gap: $spacing-base;
+}

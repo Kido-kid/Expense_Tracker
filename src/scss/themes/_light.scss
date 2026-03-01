@@ -1,0 +1,44 @@
+
+// THEME: Light (Default)
+
+
+:root {
+  // Backgrounds
+  --bg-main: #ffffff;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f6fa;
+  --bg-tertiary: #ecf0f1;
+  --bg-card: #f9f9f9;
+  --card-bg: #ffffff;
+
+  // Text
+  --text-primary: #2c3e50;
+  --text-secondary: #7f8c8d;
+  --text-tertiary: #95a5a6;
+
+  // Brand / Semantic
+  --primary-color: #ff6b87;
+  --primary-hover: #ff4d6d;
+  --secondary-color: #3498db;
+  --success-color: #2ecc71;
+  --danger-color: #e74c3c;
+  --warning-color: #f39c12;
+
+  // Borders & Shadows
+  --border-color: #dfe6e9;
+  --shadow: rgba(0, 0, 0, 0.1);
+  --shadow-hover: rgba(0, 0, 0, 0.15);
+
+  // Settings page gradient
+  --settings-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  // Cards & surfaces
+  --card-shadow: rgba(0, 0, 0, 0.1);
+  --overlay-bg: rgba(0, 0, 0, 0.7);
+  --modal-bg: rgba(0, 0, 0, 0.5);
+
+  // Form specific
+  --input-border: #ccc;
+  --close-btn: #7f8c8d;
+  --close-btn-hover: #2c3e50;
+}

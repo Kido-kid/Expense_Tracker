@@ -1,0 +1,20 @@
+
+// MOLECULES: Tagline
+
+@use '../atoms/index';
+@use '../atoms/variables' as *;
+
+.tagline-box {
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: $spacing-2xs;
+}
+
+.tagline {
+  @extend .text-muted;
+  font-family: 'Playfair Display', serif !important;
+  font-size: $font-size-xl;
+  margin: 0;
+}

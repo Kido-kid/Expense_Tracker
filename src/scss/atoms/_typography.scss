@@ -1,0 +1,117 @@
+// ==========================================================================
+// ATOMS: Typography
+// ==========================================================================
+@use 'variables' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+
+// --------------------------------------------------------------------------
+// Typography Utility Classes
+// --------------------------------------------------------------------------
+.heading-1 {
+  font-family: $font-family-base;
+  font-size: $font-size-9xl;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  margin: 0;
+}
+
+.heading-2 {
+  font-family: $font-family-base;
+  font-size: $font-size-7xl;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  margin: 0;
+}
+
+.heading-3 {
+  font-family: $font-family-base;
+  font-size: $font-size-6xl;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  margin: 0;
+}
+
+.heading-4 {
+  font-family: $font-family-base;
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-normal;
+  margin: 0;
+}
+
+.heading-5 {
+  font-family: $font-family-base;
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-normal;
+  margin: 0;
+}
+
+.text-body {
+  font-family: $font-family-base;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+}
+
+.text-small {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+}
+
+.text-tiny {
+  font-family: $font-family-base;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+}
+
+.text-bold {
+  font-weight: $font-weight-bold;
+}
+
+.text-semibold {
+  font-weight: $font-weight-semibold;
+}
+
+.text-medium {
+  font-weight: $font-weight-medium;
+}
+
+.text-muted {
+  color: $color-neutral-800;
+}
+
+// --------------------------------------------------------------------------
+// Brand Typography
+// --------------------------------------------------------------------------
+.brand-text {
+  font-family: $font-family-brand;
+  font-weight: $font-weight-bold;
+}
+
+.tagline-text {
+  font-family: $font-family-brand;
+  font-weight: $font-weight-normal;
+}
+
+.no-data {
+  color: $color-neutral-700;
+  padding: $spacing-3xl;
+  font-size: $font-size-3xl;
+  text-align: center;
+}
+
+// --------------------------------------------------------------------------
+// Legacy Compatibility
+// --------------------------------------------------------------------------
+.heading-primary {
+  @extend .heading-2;
+}
+
+.heading-secondary {
+  @extend .heading-4;
+}

@@ -1,0 +1,30 @@
+
+// ATOMS: Effects (Brand Gradient)
+
+@use 'variables' as *;
+
+.brand-gradient {
+  font-family: 'Playfair Display', serif !important;
+  font-size: $font-size-brand;
+  font-weight: $font-weight-bold;
+  background: $brand-gradient;
+  background-size: $brand-gradient-size;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradientFlow 6s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

@@ -1,0 +1,9 @@
+
+// ATOMS: Errors
+
+@use 'variables' as *;
+
+.error-text {
+  color: $color-danger;
+  font-size: $font-size-base;
+}

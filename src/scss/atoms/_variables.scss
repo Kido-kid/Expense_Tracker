@@ -1,0 +1,164 @@
+
+// ATOMS: Design Tokens / Variables
+
+
+// Primary – brand identity color
+$color-primary: #ff6a00;
+$color-primary-hover: #ee0979;
+$color-primary-light: #ff6b87;
+$color-primary-dark: #cc5500;
+
+// Secondary – supporting accents
+$color-secondary: #3498db;
+$color-secondary-hover: #2980b9;
+$color-secondary-light: #5dade2;
+$color-secondary-dark: #1f6fa5;
+
+// Accent – highlights, gradients
+$color-accent-1: #00c6ff;
+$color-accent-2: #0072ff;
+$color-accent-3: #667eea;
+$color-accent-4: #764ba2;
+
+// Success
+$color-success: #2ecc71;
+$color-success-hover: #27ae60;
+
+// Warning
+$color-warning: #f39c12;
+$color-warning-hover: #e67e22;
+
+// Danger
+$color-danger: #e74c3c;
+$color-danger-hover: #c0392b;
+$color-danger-bg: rgba(231, 76, 60, 0.05);
+$color-danger-bg-hover: rgba(231, 76, 60, 0.1);
+
+// Neutral
+$color-neutral-100: #ffffff;
+$color-neutral-200: #f9f9f9;
+$color-neutral-300: #f5f6fa;
+$color-neutral-400: #ecf0f1;
+$color-neutral-500: #dfe6e9;
+$color-neutral-600: #bdc3c7;
+$color-neutral-700: #95a5a6;
+$color-neutral-800: #7f8c8d;
+$color-neutral-900: #34495e;
+$color-neutral-1000: #2c3e50;
+$color-neutral-1100: #1e272e;
+$color-neutral-1200: #1a1a2e;
+$color-neutral-1300: #121212;
+$color-neutral-1400: #0f1419;
+
+// --------------------------------------------------------------------------
+// Border Radius
+// --------------------------------------------------------------------------
+$radius-sm: 4px;
+$radius-md: 6px;
+$radius-base: 8px;
+$radius-lg: 12px;
+$radius-xl: 14px;
+$radius-pill: 50%;
+
+// --------------------------------------------------------------------------
+// Spacing
+// --------------------------------------------------------------------------
+$spacing-2xs: 2px;
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-base: 16px;
+$spacing-lg: 20px;
+$spacing-xl: 24px;
+$spacing-2xl: 30px;
+$spacing-3xl: 40px;
+
+// --------------------------------------------------------------------------
+// Transitions
+// --------------------------------------------------------------------------
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-theme: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+// --------------------------------------------------------------------------
+// Shadows
+// --------------------------------------------------------------------------
+$shadow-sm: 0 2px 8px;
+$shadow-md: 0 4px 12px;
+$shadow-lg: 0 6px 16px;
+$shadow-xl: 0 8px 24px;
+$shadow-2xl: 0 10px 40px;
+$shadow-card: 0 12px 30px;
+
+// --------------------------------------------------------------------------
+// Z-Index
+// --------------------------------------------------------------------------
+$z-header: 100;
+$z-dropdown: 1000;
+$z-modal: 1000;
+
+// --------------------------------------------------------------------------
+// Layout
+// --------------------------------------------------------------------------
+$container-max-width: 1400px;
+$page-max-width: 1200px;
+$form-max-width: 500px;
+$login-card-width: 320px;
+$login-panel-width: 400px;
+
+// --------------------------------------------------------------------------
+// Breakpoints
+// --------------------------------------------------------------------------
+$breakpoint-xs: 480px;
+$breakpoint-sm: 700px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+// --------------------------------------------------------------------------
+// Font Families
+// --------------------------------------------------------------------------
+$font-family-base: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-family-brand: 'Playfair Display', serif;
+
+// --------------------------------------------------------------------------
+// Font Sizes
+// --------------------------------------------------------------------------
+$font-size-xs: 0.75rem; // 12px
+$font-size-sm: 0.8rem; // 12.8px
+$font-size-base: 0.85rem; // 13.6px
+$font-size-md: 0.9rem; // 14.4px
+$font-size-lg: 0.95rem; // 15.2px
+$font-size-xl: 1rem; // 16px
+$font-size-2xl: 1.05rem; // 16.8px
+$font-size-3xl: 1.1rem; // 17.6px
+$font-size-4xl: 1.2rem; // 19.2px
+$font-size-5xl: 1.3rem; // 20.8px
+$font-size-6xl: 1.5rem; // 24px
+$font-size-7xl: 1.8rem; // 28.8px
+$font-size-8xl: 2rem; // 32px
+$font-size-9xl: 2.5rem; // 40px
+$font-size-brand: 5rem; // 80px - login brand
+
+// --------------------------------------------------------------------------
+// Font Weights
+// --------------------------------------------------------------------------
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+// --------------------------------------------------------------------------
+// Line Heights
+// --------------------------------------------------------------------------
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// --------------------------------------------------------------------------
+// Brand Gradient Colors (reusable)
+// --------------------------------------------------------------------------
+$brand-gradient: linear-gradient(270deg, $color-primary, $color-primary-hover, $color-accent-1, $color-accent-2);
+$brand-gradient-size: 600% 600%;

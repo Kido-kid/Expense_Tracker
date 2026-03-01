@@ -1,0 +1,18 @@
+
+// MOLECULES: Form Field
+
+@use '../atoms/index';
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  input {
+    @extend .input;
+  }
+
+  .error {
+    @extend .error-text;
+  }
+}

@@ -1,0 +1,26 @@
+<section class="LoginComponent" [ngClass]="theme" role="main" aria-labelledby="welcome-note">
+    <!--Left Panel-->
+    <section class="__descriptivePanel" aria-live="polite">
+        <h2 id="welcome-note">Welcome to
+            <span class="brand" aria-label="Expense Tracker">Expense Tracker</span></h2>
+            <div class="taglineBox">
+                @for(line of visibleTaglines;track $index){
+                    <p class="tagline" [@fadeSlide]>
+                        {{ line }}
+                    </p>
+                }                  
+            </div>
+    </section>
+    <!--Right Panel-->
+    <section class="__loginFormPanel" aria-labelledby="login-form-title">
+        <div class="loginCard">
+            <h2 id="login-form-title">Log In</h2>
+        <p>Login to your account</p> 
+        <form class="loginBox" aria-label="Login Form">
+            <input type="email" placeholder="Email : example@gmail.com" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="btn btn--primary">Login</button>
+        </form>
+        </div>      
+    </section>
+</section>

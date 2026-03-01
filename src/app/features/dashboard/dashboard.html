@@ -1,0 +1,67 @@
+<main class="dashboard" role="main" aria-labelledby="dashboard-title">
+  <header class="dashboard__header">
+    <h1 id="dashboard-title" class="dashboard__title">Financial Dashboard</h1>
+    <div class="year-selector">
+      <label for="dashboard-year" class="year-selector__label">Year:</label>
+      <select id="dashboard-year" class="year-selector__select" [value]="selectedYear()"
+        (change)="selectedYear.set(+$any($event.target).value)" aria-label="Select year for dashboard">
+        @for (year of availableYears(); track year) {
+        <option [value]="year">{{ year }}</option>
+        }
+      </select>
+    </div>
+  </header>
+
+  <section class="dashboard__stats" aria-label="Financial statistics">
+    <article class="stat-card stat-card--income" (click)="navigateToExpenses('income')"
+      (keydown.enter)="navigateToExpenses('income')"
+      (keydown.space)="navigateToExpenses('income'); $event.preventDefault()" role="button" tabindex="0"
+      aria-label="Total income, click to see details">
+      <div class="stat-card__icon" aria-hidden="true">💰</div>
+      <div class="stat-card__content">
+        <h3 class="stat-card__label">Total Income</h3>
+        <p class="stat-card__value">{{ totalIncome() | currencyConvert }}</p>
+      </div>
+      <div class="stat-card__overlay">See Details</div>
+    </article>
+
+    <article class="stat-card stat-card--expense" (click)="navigateToExpenses('expense')"
+      (keydown.enter)="navigateToExpenses('expense')"
+      (keydown.space)="navigateToExpenses('expense'); $event.preventDefault()" role="button" tabindex="0"
+      aria-label="Total expenses, click to see details">
+      <div class="stat-card__icon" aria-hidden="true">💸</div>
+      <div class="stat-card__content">
+        <h3 class="stat-card__label">Total Expenses</h3>
+        <p class="stat-card__value">{{ totalExpenses() | currencyConvert }}</p>
+      </div>
+      <div class="stat-card__overlay">See Details</div>
+    </article>
+
+    <article class="stat-card stat-card--balance" [class.stat-card--negative]="currentBalance() < 0"
+      (click)="navigateToExpenses('all')" (keydown.enter)="navigateToExpenses('all')"
+      (keydown.space)="navigateToExpenses('all'); $event.preventDefault()" role="button" tabindex="0"
+      aria-label="Current balance, click to see details">
+      <div class="stat-card__icon" aria-hidden="true">💵</div>
+      <div class="stat-card__content">
+        <h3 class="stat-card__label">Current Balance</h3>
+        <p class="stat-card__value">{{ currentBalance() | currencyConvert }}</p>
+      </div>
+      <div class="stat-card__overlay">See Details</div>
+    </article>
+
+    <article class="stat-card stat-card--category" (click)="navigateToExpenses('category')"
+      (keydown.enter)="navigateToExpenses('category')"
+      (keydown.space)="navigateToExpenses('category'); $event.preventDefault()" role="button" tabindex="0"
+      aria-label="Highest expense category, click to see details">
+      <div class="stat-card__icon" aria-hidden="true">📊</div>
+      <div class="stat-card__content">
+        <h3 class="stat-card__label">Highest Expense Category</h3>
+        <p class="stat-card__category">{{ highestExpenseCategory().category }}</p>
+        <p class="stat-card__amount">{{ highestExpenseCategory().amount | currencyConvert }}</p>
+      </div>
+      <div class="stat-card__overlay">See Details</div>
+    </article>
+  </section>
+
+  <app-analytics [selectedYear]="selectedYear()" [showYearFilter]="false" />
+</main>

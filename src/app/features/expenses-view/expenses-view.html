@@ -1,0 +1,84 @@
+<main class="expenses" role="main" aria-label="Expenses management">
+  <header class="expenses__header">
+    <h1 class="expenses__title">Expenses</h1>
+    <button class="expenses__add-btn" (click)="openAddForm()" aria-label="Add new expense">+ Add New Expense</button>
+  </header>
+
+  <section class="expenses__filters" role="search" aria-label="Filter expenses">
+    <input class="expenses__filter-input" type="text" placeholder="Search by title..." [value]="searchTerm()"
+      (input)="searchTerm.set($any($event.target).value)" aria-label="Search expenses by title">
+
+    <select class="expenses__filter-select" [(ngModel)]="filterType"
+      (change)="filterType.set($any($event.target).value)" aria-label="Filter by type">
+      <option value="all">All Types</option>
+      @for (type of types; track type) {
+      <option [value]="type">{{ type }}</option>
+      }
+    </select>
+
+    <select class="expenses__filter-select" [(ngModel)]="filterCategory"
+      (change)="filterCategory.set($any($event.target).value)" aria-label="Filter by category">
+      <option value="all">All Categories</option>
+      @for (cat of categories; track cat) {
+      <option [value]="cat">{{ cat }}</option>
+      }
+    </select>
+
+    <select class="expenses__filter-select" [(ngModel)]="filterYear"
+      (change)="filterYear.set($any($event.target).value === 'all' ? 'all' : +$any($event.target).value)"
+      aria-label="Filter by year">
+      <option value="all">All Years</option>
+      @for (year of availableYears(); track year) {
+      <option [value]="year">{{ year }}</option>
+      }
+    </select>
+
+    <input class="expenses__filter-input" type="date" placeholder="From" [value]="dateFrom()"
+      (input)="dateFrom.set($any($event.target).value)" aria-label="Filter from date">
+
+    <input class="expenses__filter-input" type="date" placeholder="To" [value]="dateTo()"
+      (input)="dateTo.set($any($event.target).value)" aria-label="Filter to date">
+  </section>
+
+  <section class="expenses__list" role="list" aria-label="Expense items">
+    @if (filteredExpenses().length === 0) {
+    <p class="expenses__no-data" role="status">No expenses found</p>
+    } @else {
+    @for (expense of filteredExpenses(); track trackByExpense($index, expense)) {
+    <article class="expense-card" [class.expense-card--income]="expense.type === 'income'"
+      [class.expense-card--overspending]="expense.type === 'expense' && getCategoryStatus(expense.category)"
+      role="listitem"
+      [attr.aria-label]="expense.title + ', ' + expense.category + ', ' + (expense.type === 'income' ? 'income' : 'expense') + ' of ' + (expense.amount | currencyConvert)">
+      @if (expense.type === 'expense' && getCategoryStatus(expense.category); as status) {
+      <div class="expense-card__badge" role="alert" aria-live="polite">
+        <span class="material-icons-outlined"
+          style="color: #f1c40f; font-size: 1.1em; vertical-align: middle; margin-right: 4px;">warning</span> {{
+        expense.category }}: ${{ status.spent | number:'1.0-0' }} / ${{ status.budget | number:'1.0-0' }}
+      </div>
+      }
+      <div class="expense-card__info">
+        <h3 class="expense-card__title">{{ expense.title }}</h3>
+        <p class="expense-card__meta">{{ expense.category }} • {{ expense.date }}</p>
+      </div>
+      <div class="expense-card__amount">
+        <span class="expense-card__amount-value">{{ expense.type === 'income' ? '+' : '-' }}{{ expense.amount |
+          currencyConvert }}</span>
+      </div>
+      <div class="expense-card__actions">
+        <button class="expense-card__action-btn" (click)="openEditForm(expense)" aria-label="Edit {{ expense.title }}">
+          <span class="material-icons-outlined" style="color: #f39c12;">edit</span>
+        </button>
+        <button class="expense-card__action-btn" (click)="deleteExpense(expense)"
+          aria-label="Delete {{ expense.title }}">
+          <span class="material-icons-outlined" style="color: #7f8c8d;">delete_outline</span>
+        </button>
+      </div>
+    </article>
+    }
+    }
+  </section>
+</main>
+
+@if (showForm()) {
+<app-expense-form [expense]="editingExpense()" (close)="closeForm()" />
+}

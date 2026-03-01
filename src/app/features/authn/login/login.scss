@@ -1,0 +1,62 @@
+// ==========================================================================
+// PAGE: Login (Authn)
+// ==========================================================================
+@use '../../../../scss/main';
+
+.LoginComponent {
+  @extend .login-layout;
+
+  .__descriptivePanel,
+  .__loginFormPanel {
+    @extend .__panel;
+  }
+}
+
+/* LEFT PANEL */
+.__descriptivePanel {
+  @extend .descriptive-panel;
+
+  h1.brand {
+    font-size: 3rem !important;
+  }
+}
+
+.brand {
+  @extend .brand-gradient;
+}
+
+.taglineBox {
+  @extend .tagline-box;
+}
+
+.tagline {
+  @extend .tagline;
+}
+
+/* RIGHT PANEL */
+.__loginFormPanel {
+  max-width: 400px;
+}
+
+.loginCard {
+  @extend .login-card;
+}
+
+/* Login Form */
+.loginBox {
+  @extend .login-form;
+  @extend .form-field;
+}
+
+/* RESPONSIVE BEHAVIOR */
+@media (max-width: 700px) {
+  .LoginComponent {
+    flex-direction: column;
+    gap: 0px;
+  }
+
+  .__descriptivePanel,
+  .__loginFormPanel {
+    max-width: 100%;
+  }
+}

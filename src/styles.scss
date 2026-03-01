@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+// ==========================================================================
+// Global Styles Entry Point
+// ==========================================================================
+// This file imports the complete Atomic Design system.
+// Theme CSS variables are defined within scss/themes/.
+// No additional root-level variables needed here.
+// ==========================================================================
+
+@use 'scss/main.scss' as *;

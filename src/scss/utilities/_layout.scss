@@ -1,0 +1,24 @@
+
+// UTILITIES: Layout
+
+@use '../atoms/variables' as *;
+
+// Page Container
+.page-container {
+  padding: $spacing-lg;
+  max-width: $page-max-width;
+  margin: 0 auto;
+}
+
+// Responsive padding
+@media (max-width: $breakpoint-md) {
+  .page-container {
+    padding: $spacing-base;
+  }
+}
+
+@media (max-width: $breakpoint-xs) {
+  .page-container {
+    padding: $spacing-md;
+  }
+}

@@ -1,0 +1,119 @@
+// ==========================================================================
+// PAGE: Expenses View
+// ==========================================================================
+@use '../../../scss/main.scss';
+
+.expenses {
+  @extend .page-container;
+}
+
+.expenses__header {
+  @extend .header;
+  justify-content: space-between;
+}
+
+.expenses__title {
+  margin: 0;
+}
+
+.expenses__add-btn {
+  @extend .btn;
+  @extend .btn--primary;
+}
+
+.expenses__filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.expenses__filter-input,
+.expenses__filter-select {
+  @extend .input-expenses;
+}
+
+.expenses__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.expenses__no-data {
+  @extend .no-data;
+}
+
+.expense-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--bg-primary);
+  border-radius: 8px;
+  border-left: 4px solid var(--danger-color);
+  box-shadow: 0 2px 8px var(--shadow);
+  position: relative;
+  transition: box-shadow 0.2s ease, background 0.3s;
+  color: var(--text-primary);
+
+  &:hover {
+    box-shadow: 0 4px 12px var(--shadow-hover);
+  }
+
+  &:focus-within {
+    outline: 2px solid #4ecdc4;
+    outline-offset: 2px;
+  }
+}
+
+.expense-card--income {
+  border-left-color: var(--success-color);
+}
+
+.expense-card--overspending {
+  border: 3px solid var(--danger-color);
+  border-left-width: 4px;
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.expense-card__badge {
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  background: var(--danger-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.expense-card__info {
+  flex: 1;
+}
+
+.expense-card__title {
+  margin: 0 0 4px 0;
+  font-size: 1.1rem;
+}
+
+.expense-card__meta {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.expense-card__amount-value {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.expense-card__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.expense-card__action-btn {
+  @extend .btn;
+}

@@ -1,0 +1,35 @@
+// MAIN SCSS – Atomic Design Entry Point
+
+// --- Atoms ---
+@use 'atoms/variables';
+@use 'atoms/typography';
+@use 'atoms/buttons';
+@use 'atoms/effects';
+@use 'atoms/inputs';
+@use 'atoms/errors';
+@use 'atoms/icons';
+
+// --- Base ---
+@use 'base/global';
+
+// --- Themes ---
+@use 'themes/light';
+@use 'themes/dark';
+
+// --- Molecules ---
+@use 'molecules/form-field';
+@use 'molecules/form';
+@use 'molecules/tagline';
+@use 'molecules/year-selector';
+@use 'molecules/header';
+
+// --- Organisms ---
+@use 'organisms/descriptive-panel';
+@use 'organisms/login-card';
+
+// --- Templates ---
+@use 'templates/login-layout';
+
+// --- Utilities ---
+@use 'utilities/layout';
+@use 'utilities/accessibility';

@@ -1,0 +1,66 @@
+
+// BASE: Global Reset & Defaults
+
+@use '../atoms/variables' as *;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-main);
+  font-family: $font-family-base;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+  color: var(--text-primary);
+  transition: $transition-theme;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-family-base;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+}
+
+h1 {
+  font-size: $font-size-9xl;
+}
+
+h2 {
+  font-size: $font-size-7xl;
+}
+
+h3 {
+  font-size: $font-size-6xl;
+}
+
+h4 {
+  font-size: $font-size-4xl;
+}
+
+h5 {
+  font-size: $font-size-3xl;
+}
+
+h6 {
+  font-size: $font-size-xl;
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: $font-family-base;
+}

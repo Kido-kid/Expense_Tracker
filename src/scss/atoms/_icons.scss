@@ -1,0 +1,52 @@
+
+// ATOMS: Icons 
+
+
+@use 'variables' as *;
+
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    &--sm {
+        font-size: $font-size-xl;
+        width: 24px;
+        height: 24px;
+    }
+
+    &--md {
+        font-size: $font-size-5xl;
+        width: 32px;
+        height: 32px;
+    }
+
+    &--lg {
+        font-size: $font-size-9xl;
+        width: 48px;
+        height: 48px;
+    }
+
+    // Contextual icon colors
+    &--success {
+        color: $color-success;
+    }
+
+    &--danger {
+        color: $color-danger;
+    }
+
+    &--warning {
+        color: $color-warning;
+    }
+
+    &--primary {
+        color: $color-primary;
+    }
+
+    &--info {
+        color: $color-secondary;
+    }
+}
