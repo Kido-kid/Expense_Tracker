@@ -1,7 +1,6 @@
-// ==========================================================================
-// PAGE: Expenses View
-// ==========================================================================
+
 @use '../../../scss/main.scss';
+@use '../../../scss/atoms/variables' as *;
 
 .expenses {
   @extend .page-container;
@@ -13,18 +12,20 @@
 }
 
 .expenses__title {
-  margin: 0;
+  @extend .heading-3;
 }
+
 
 .expenses__add-btn {
   @extend .btn;
   @extend .btn--primary;
 }
 
+
 .expenses__filters {
   display: flex;
-  gap: 12px;
-  margin-bottom: 24px;
+  gap: $spacing-md;
+  margin-bottom: $spacing-xl;
   flex-wrap: wrap;
 }
 
@@ -36,33 +37,34 @@
 .expenses__list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: $spacing-md;
 }
 
 .expenses__no-data {
   @extend .no-data;
 }
 
+
 .expense-card {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 16px;
+  gap: $spacing-base;
+  padding: $spacing-base;
   background: var(--bg-primary);
-  border-radius: 8px;
+  border-radius: $radius-base;
   border-left: 4px solid var(--danger-color);
-  box-shadow: 0 2px 8px var(--shadow);
+  box-shadow: $shadow-sm var(--shadow);
   position: relative;
-  transition: box-shadow 0.2s ease, background 0.3s;
+  transition: box-shadow $transition-fast, background $transition-base;
   color: var(--text-primary);
 
   &:hover {
-    box-shadow: 0 4px 12px var(--shadow-hover);
+    box-shadow: $shadow-md var(--shadow-hover);
   }
 
   &:focus-within {
-    outline: 2px solid #4ecdc4;
-    outline-offset: 2px;
+    outline: 2px solid var(--primary-color);
+    outline-offset: $spacing-2xs;
   }
 }
 
@@ -73,47 +75,49 @@
 .expense-card--overspending {
   border: 3px solid var(--danger-color);
   border-left-width: 4px;
-  background: rgba(231, 76, 60, 0.05);
+  background: $color-danger-bg;
 }
+
 
 .expense-card__badge {
   position: absolute;
-  top: -12px;
-  right: 16px;
+  top: -$spacing-md;
+  right: $spacing-base;
   background: var(--danger-color);
-  color: white;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  color: $color-neutral-100;
+  padding: $spacing-xs $spacing-md;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  box-shadow: $shadow-sm var(--shadow);
 }
+
 
 .expense-card__info {
   flex: 1;
 }
 
 .expense-card__title {
-  margin: 0 0 4px 0;
-  font-size: 1.1rem;
+  @extend .heading-5;
+  margin: 0 0 $spacing-xs 0;
 }
 
 .expense-card__meta {
+  @extend .text-small;
   margin: 0;
   color: var(--text-secondary);
-  font-size: 0.9rem;
 }
 
 .expense-card__amount-value {
-  font-size: 1.3rem;
-  font-weight: bold;
+  @extend .heading-4;
+  font-weight: $font-weight-bold;
 }
 
 .expense-card__actions {
   display: flex;
-  gap: 8px;
+  gap: $spacing-sm;
 }
 
 .expense-card__action-btn {
-  @extend .btn;
+  @extend .btn-icon;
 }

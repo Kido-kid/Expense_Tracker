@@ -15,6 +15,11 @@
       <h2 id="login-form-title">Log In</h2>
       <p>Login to your account</p>
       <form class="loginBox" [formGroup]="loginForm" (ngSubmit)="onSubmit()" aria-label="Login Form">
+        @if (loginError()) {
+        <div class="form-field">
+          <small class="error">{{ loginError() }}</small>
+        </div>
+        }
         <div class="form-field">
           <input type="email" formControlName="email" placeholder="Email : example@gmail.com">
           @if (loginForm.get('email')?.invalid && loginForm.get('email')?.touched) {

@@ -1,7 +1,6 @@
-// ==========================================================================
-// PAGE: Analytics
-// ==========================================================================
+
 @use '../../../scss/main.scss';
+@use '../../../scss/atoms/variables' as *;
 
 .analytics-container {
   @extend .page-container;
@@ -9,13 +8,16 @@
 
 .analytics-header {
   @extend .header;
+  flex-direction: column;
+  align-items: flex-start;
 
   h1 {
-    margin: 0 0 8px 0;
+    @extend .heading-3;
     color: var(--text-primary);
   }
 
   .subtitle {
+    @extend .text-body;
     margin: 0;
     color: var(--text-secondary);
   }
@@ -24,19 +26,19 @@
 .charts-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
-  gap: 30px;
+  gap: $spacing-2xl;
 }
 
 .chart-card {
   background: var(--bg-primary);
-  padding: 24px;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px var(--shadow);
-  transition: background 0.3s ease, box-shadow 0.3s ease;
+  padding: $spacing-xl;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md var(--shadow);
+  transition: background $transition-base, box-shadow $transition-base;
 
   h2 {
-    margin: 0 0 20px 0;
-    font-size: 1.2rem;
+    @extend .heading-4;
+    margin: 0 0 $spacing-lg 0;
     color: var(--text-primary);
   }
 }
@@ -63,7 +65,8 @@
   @extend .sr-only;
 }
 
-@media (max-width: 992px) {
+// Responsive
+@media (max-width: $breakpoint-lg) {
   .charts-grid {
     grid-template-columns: 1fr;
   }
@@ -73,13 +76,13 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: $breakpoint-md) {
   .charts-grid {
-    gap: 20px;
+    gap: $spacing-lg;
   }
 
   .chart-card {
-    padding: 16px;
+    padding: $spacing-base;
   }
 
   .chart-wrapper {
@@ -87,12 +90,12 @@
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: $breakpoint-xs) {
   .chart-card {
-    padding: 12px;
+    padding: $spacing-md;
 
     h2 {
-      font-size: 1rem;
+      font-size: $font-size-xl;
     }
   }
 

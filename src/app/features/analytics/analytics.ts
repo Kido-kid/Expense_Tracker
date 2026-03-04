@@ -197,6 +197,7 @@ export class Analytics {
       .attr('y', d => y(d.amount) - 5)
       .attr('text-anchor', 'middle')
       .attr('font-size', '12px')
+      .attr('fill', 'var(--text-primary)')
       .text(d => `$${d.amount.toFixed(0)}`);
   }
 }

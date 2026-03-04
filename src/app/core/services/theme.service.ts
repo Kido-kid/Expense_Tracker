@@ -40,7 +40,7 @@ export class ThemeService {
         return stored;
       }
     } catch {
-      // localStorage unavailable (SSR, private browsing, etc.)
+      
     }
     return 'light';
   }
@@ -52,7 +52,7 @@ export class ThemeService {
     try {
       localStorage.setItem(THEME_STORAGE_KEY, theme);
     } catch {
-      // localStorage unavailable
+      
     }
   }
 }

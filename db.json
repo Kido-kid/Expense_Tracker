@@ -491,6 +491,16 @@
       "type": "expense",
       "date": "2026-02-26",
       "createdAt": "2026-02-26T11:03:48.317Z"
+    },
+    {
+      "id": "1772613434580",
+      "userId": "example@gmail.com",
+      "title": "Salary Paid",
+      "amount": 100,
+      "category": "Bills",
+      "type": "expense",
+      "date": "2026-03-04",
+      "createdAt": "2026-03-04T08:37:14.580Z"
     }
   ],
   "settings": [

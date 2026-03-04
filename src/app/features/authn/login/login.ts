@@ -14,6 +14,7 @@ import { TaglineService } from '../../../core/services/tagline.service';
 
 export class Login {
   loginForm: FormGroup;
+  loginError = signal<string | null>(null);
   private readonly authService = inject(AuthService);
   private readonly router = inject(Router);
   private readonly taglineService = inject(TaglineService);
@@ -36,9 +37,10 @@ export class Login {
      const { email, password } = this.loginForm.getRawValue();
      const success = this.authService.login(email,password);
      if(success){
+        this.loginError.set(null);
         this.router.navigate(['/dashboard']);
       } else {
-        alert('Invalid credentials');
+        this.loginError.set('Invalid email or password');
       }
 
   }
